@@ -1,3 +1,4 @@
+Architecture Stories HU01/HU01
 | Identifier| HU01 | 
 |-----------|------|
 | Name |  Patient record|
