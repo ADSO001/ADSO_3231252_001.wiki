@@ -9,6 +9,6 @@
 | Mockups |PNG / LINK|
 |Autor| @vinasco467 @calvoleo29|
 
-##HU02 - Medical record
+## HU02 - Medical record
 
  
