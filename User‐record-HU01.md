@@ -1,6 +1,6 @@
-#hu01-Patient-record.
+# hu01-Patient-record.
 
-##histories
+## histories
 | Identifier| HU01 | 
 |-----------|------|
 | Name |  Patient record|
