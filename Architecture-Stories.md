@@ -8,5 +8,7 @@
 |Autor| @vinasco467 @calvoleo29|
 
 # HU02 - Medical record.
-
+| Identifier| HU02 | 
+|-----------|------|
+| Name |  Medical record|
  
