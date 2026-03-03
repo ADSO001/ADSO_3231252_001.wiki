@@ -1,5 +1,6 @@
-#HU01 - Patient record.#
+#HU01 - Patient record.
 
+##histories
 | Identifier| HU01 | 
 |-----------|------|
 | Name |  Patient record|
@@ -8,6 +9,6 @@
 | Mockups |PNG / LINK|
 |Autor| @vinasco467 @calvoleo29|
 
-#HU02 - Medical record
+##HU02 - Medical record
 
  
