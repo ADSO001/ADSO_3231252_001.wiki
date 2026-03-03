@@ -1,4 +1,5 @@
-#HU01 - patient record.
+#HU01 - patient record.#
+
 | Identifier| HU01 | 
 |-----------|------|
 | Name |  Patient record|
