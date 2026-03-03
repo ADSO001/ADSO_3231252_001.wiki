@@ -1,4 +1,4 @@
-#HU01 - patient record.#
+#HU01 - Patient record.#
 
 | Identifier| HU01 | 
 |-----------|------|
@@ -7,5 +7,7 @@
 | Acceptance criteria | 1. The site includes the required places to fill in the patient's info.<br> 2. It's an intuitive interface |
 | Mockups |PNG / LINK|
 |Autor| @vinasco467 @calvoleo29|
+
+#HU02 - Medical record
 
  
