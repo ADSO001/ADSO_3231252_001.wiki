@@ -6,7 +6,11 @@
 | Acceptance criteria | 1. The site includes the required places to fill in the patient's info.<br> 2. It's an intuitive interface.<br> 3. The system should allow the patient to enter full name, ID number, email and password.<br> 4. All required fields must be validated before creating the account.<br> 5. The email should be uniqued and not previously registered.<br> 6. The password must meet defined security requirements.<br> 7. The system must display an error message if any required field is empty or invalid.<br> 8. The patient account must be created inmediately after successful validation.<br> 9. The patient must be able to log in after registration.<br> 10. The system must store the password.|
 | Mockups |PNG / LINK|
 |Autor| @vinasco467 @calvoleo29|
-
+## Revisión 
+|Criteria| Comment| Done by |
+|-|-|-|
+| Complete | It's complete because we added the process that the patient should go through when signing in a new account; also, we're considering the errors and how to fix them.|@calvoleo29|
+| Consistent | It's the history for the 
 # HU02 - Medical record.
 | Identifier| HU02 | 
 |-----------|------|
