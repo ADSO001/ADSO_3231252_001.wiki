@@ -1,9 +1,9 @@
-# HU01 - Patient record.
-| Identifier| HU01 | 
+# HU-01 - Patient record.
+| Identifier| HU-01 | 
 |-----------|------|
 | Name |Patient record|
 |Description | As patient, I want to sign up an online account so that I can manage my health information.|
-| Acceptance criteria | 1. The site includes the required places to fill in the patient's info.<br> 2. It's an intuitive interface.<br> 3. The system should allow the patient to enter full name, ID number, email and password.<br> 4. All required fields must be validated before creating the account.<br> 5. The email should be uniqued and not previously registered.<br> 6. The password must meet defined security requirements.<br> 7. The system must display an error message if any required field is empty or invalid.<br> 8. The patient account must be created inmediately after successful validation.<br> 9. The patient must be able to log in after registration.<br> 10. The system must store the password.|
+| Acceptance criteria | 1. The system should allow the patient to select his roll and enter full name, email, phone number, password, confirm password, date of birth by a display bar, gender by a display bar, address, type of personal ID by a display bar, ID number, and emergency phone number. <br> 2. All required fields must be validated before creating the account.<br> 3. The email should be uniqued and not previously registered.<br> 4. The password must meet defined security requirements: min 8-max 12, a cap letter, and a special character.<br> 5. The system must display an error message if any required field is empty or invalid.<br> 6. The patient account must be created inmediately after successful validation.<br> 7. The patient must be able to log in after registration.<br> 8. The system must store the password.|
 | Mockups |PNG / LINK|
 |Autor| @vinasco467|
 
@@ -21,8 +21,8 @@
 
 
 
-# HU02 - Medical record.
-| Identifier| HU02 | 
+# HU-02 - Medical record.
+| Identifier| HU-02 | 
 |-----------|------|
 | Name |Registration and approval of doctor|
 |Description | As a doctor, I want to sing up an online account to manage my patients' appointments and health history.|
@@ -42,8 +42,8 @@
 |Short|It can be done in just one sprint.|@calvoleo29|
 |Verifiable|The system will create the application and submit it to the admin within the first 10 minutes, so the admin wil be able to review it and accept the application.|@calvoleo29|
 
-# HU03 - User login. 
-| Identifier| HU03 | 
+# HU-03 - User login. 
+| Identifier| HU-03 | 
 |-----------|------|
 | Name |User login.|
 |Description |As a registered user, I want to log into the system so that I can access my account according to my role and permissions.|
@@ -66,7 +66,7 @@
 
 
 # HU## - TEMPLATE.
-| Identifier| HU01 | 
+| Identifier| HU## | 
 |-----------|------|
 | Name |Patient record|
 |Description | |
