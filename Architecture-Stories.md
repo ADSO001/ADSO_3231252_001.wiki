@@ -40,7 +40,7 @@
 
 
 
-# HU01 - Patient record.
+# HU## - TEMPLATE.
 | Identifier| HU01 | 
 |-----------|------|
 | Name |Patient record|
@@ -49,7 +49,7 @@
 | Mockups ||
 |Autor| @vinasco467|
 
-## Revisión 
+Revisión 
 |Criteria| Comment| Done by |
 |-|-|-|
 | Complete | |@calvoleo29|
@@ -59,7 +59,6 @@
 |Estimable||@calvoleo29|
 |Short||@calvoleo29|
 | verifiable| |@calvoleo29|
-
 
 HU-01 Registro de Paciente
 HU-02 Registro de Médico
@@ -72,3 +71,5 @@ HU-08 Notificación Recordatorio
 HU-09 Historial Médico
 HU-10 Dashboard Administrativo
 HU-11 Gestión de Especialidades
+
+-------------------------------------------------------------------------------------------------
