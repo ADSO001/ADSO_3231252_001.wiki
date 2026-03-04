@@ -16,11 +16,11 @@
 | Mockups |PNG / LINK|
 |Autor| @vinasco467 @calvoleo29|
 
-# HU02 - 
+# HU03 - User login. 
 | Identifier| HU03 | 
 |-----------|------|
-| Name ||
-|Description | |
+| Name |User login.|
+|Description |As a registered user, I want to log into the system so that I can access my account according to my role and permissions.|
 | Acceptance criteria ||
 | Mockups |PNG / LINK|
 |Autor| @vinasco467 @calvoleo29|
