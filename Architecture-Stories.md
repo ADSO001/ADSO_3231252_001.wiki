@@ -5,12 +5,20 @@
 |Description | As patient, I want to sign up an online account so that I can manage my health information.|
 | Acceptance criteria | 1. The site includes the required places to fill in the patient's info.<br> 2. It's an intuitive interface.<br> 3. The system should allow the patient to enter full name, ID number, email and password.<br> 4. All required fields must be validated before creating the account.<br> 5. The email should be uniqued and not previously registered.<br> 6. The password must meet defined security requirements.<br> 7. The system must display an error message if any required field is empty or invalid.<br> 8. The patient account must be created inmediately after successful validation.<br> 9. The patient must be able to log in after registration.<br> 10. The system must store the password.|
 | Mockups |PNG / LINK|
-|Autor| @vinasco467 @calvoleo29|
+|Autor| @vinasco467|
+
 ## Revisión 
 |Criteria| Comment| Done by |
 |-|-|-|
 | Complete | It's complete because we added the process that the patient should go through when signing in a new account; also, we're considering the errors and how to fix them.|@calvoleo29|
-| Consistent | It's the history for the 
+| Consistent | It's the history for the patient to create the online account, it shouldn't be duplicated since this process should be done only one time.|@calvoleo29|
+|Negotiable| The history can be updated by the master and developers to find the most intuitive and easies way for the patients to go through the registration process.| @calvoleo29|
+|valuable|The patient will be able to access an online account and use the services provided by the health company|@calvoleo29|
+|Estimable| It has the enough information for the developers to calculate the required time to build it|@calvoleo29|
+|Short|A good developer can get it done by 1 week and a half.|@calvoleo29|
+| verifiable| It's verifiable by creating the online account and saving the patient information on the system, if it doesn't appear on the data base or on the software, it'd mean the software is not working. |@calvoleo29|
+
+
 # HU02 - Medical record.
 | Identifier| HU02 | 
 |-----------|------|
