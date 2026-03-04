@@ -7,7 +7,7 @@
 | Mockups |PNG / LINK|
 |Autor| @vinasco467|
 
-## Revisión 
+## Review
 |Criteria| Comment| Done by |
 |-|-|-|
 | Complete | It's complete because we added the process that the patient should go through when signing in a new account; also, we're considering the errors and how to fix them.|@calvoleo29|
@@ -19,6 +19,8 @@
 | verifiable| It's verifiable by creating the online account and saving the patient information on the system, if it doesn't appear on the data base or on the software, it'd mean the software is not working. |@calvoleo29|
 
 
+
+
 # HU02 - Medical record.
 | Identifier| HU02 | 
 |-----------|------|
@@ -28,6 +30,18 @@
 | Mockups |PNG / LINK|
 |Autor| @vinasco467 @calvoleo29|
 
+
+## Review
+|Criteria| Comment| Done by |
+|-|-|-|
+| Complete | It's complete since the doctor will be able to go through the registration process, and the site will show him any error and how to fix it, also, the doctor will be informed about the application should be checked by the admin.  |@calvoleo29|
+| Consistent |It's an unique history, so it won't be associated to any users' history |@calvoleo29|
+|Negotiable|It's negotiable, so we can explore the easiest way to build it with the developers | @calvoleo29|
+|valuable|By using this, the admin will be able to get the doctors added to the system, so they will be working for the company and making money.|@calvoleo29|
+|Estimable| The history has the enough information for the developers to calculate the estimated time to build it.|@calvoleo29|
+|Short|It can be done in just one sprint.|@calvoleo29|
+|Verifiable|The system will create the application and submit it to the admin within the first 10 minutes, so the admin wil be able to review it and accept the application.|@calvoleo29|
+
 # HU03 - User login. 
 | Identifier| HU03 | 
 |-----------|------|
@@ -36,6 +50,17 @@
 | Acceptance criteria |1. The system must allow users to enter their registered email and password.<br> 2. Both fields must be filled in.<br> 3. The system must validate that the email exists in the database.<br> 4. The system must validate that the password matches the encrypted password stored in the system.<br> 5.If the credentials are incorrect, the system must display a clear error message.<br> 6. If the user is a Patient, the system must allow him to access the account after successful authentication<br> 7. If the user is a Doctor with “Pending Approval” status, the system must deny access and display a message indicating that the account is under review.<br> 8. The system must redirect users to the appropriate dashboard based on their role.<br> 9.The system must create a secure session after successful login.<br> 10. The system must include a logout option to securely end the session.|
 | Mockups |PNG / LINK|
 |Autor| @vinasco467 @calvoleo29|
+
+## Review
+|Criteria| Comment| Done by |
+|-|-|-|
+| Complete | |@calvoleo29|
+| Consistent | |@calvoleo29|
+|Negotiable| | @calvoleo29|
+|valuable||@calvoleo29|
+|Estimable||@calvoleo29|
+|Short||@calvoleo29|
+| verifiable| |@calvoleo29|
 -------------------------------------------------------------------------------------------------------------
 
 
@@ -49,7 +74,7 @@
 | Mockups ||
 |Autor| @vinasco467|
 
-Revisión 
+Review
 |Criteria| Comment| Done by |
 |-|-|-|
 | Complete | |@calvoleo29|
