@@ -63,6 +63,27 @@
 | verifiable| It is testable by entering the right log info and acessing the account without gtting a password error |@calvoleo29|
 -------------------------------------------------------------------------------------------------------------
 
+# HU-04 - TEMPLATE.
+| Identifier| HU-04 | 
+|-----------|------|
+| Name |Patient record|
+|Description | |
+| Acceptance criteria | |
+| Mockups ||
+|Autor| @vinasco467|
+
+Review
+|Criteria| Comment| Done by |
+|-|-|-|
+| Complete | |@calvoleo29|
+| Consistent | |@calvoleo29|
+|Negotiable| | @calvoleo29|
+|valuable||@calvoleo29|
+|Estimable||@calvoleo29|
+|Short||@calvoleo29|
+| verifiable| |@calvoleo29|
+
+--------------------------------------------------------------------------------------------------
 
 
 # HU## - TEMPLATE.
