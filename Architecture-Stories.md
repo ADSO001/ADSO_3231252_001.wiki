@@ -63,29 +63,72 @@
 | verifiable| It is testable by entering the right log info and acessing the account without gtting a password error |@calvoleo29|
 -------------------------------------------------------------------------------------------------------------
 
-# HU04 - Adminidtrastor main dashboard.
+# HU-04 - Administrator main dashboard.
 | Identifier| HU04 | 
 |-----------|------|
-| Name |Adminidtrastor main dashboard|
+| Name |Administrator main dashboard|
 |Description |As an administrator, I want to access a main dashboard with key system metrics so that I can monitor the overall performance of the platform.|
 |Acceptance criteria|1. The dashboard shows the total number of registered patients.<br> 2. The dashboard shows the number of active doctors.<br> 3.It includes today’s scheduled appointments.<br> 4. It includes the total appointments for the current month.<br> 5. Confirmation performance rates are visible.<br> 6. Confirmation channels used by patients are displayed.<br> 7. A list of today’s appointments appears with their current status.<br> 8. Data is updated automatically when the page loads.|
 |Mockups|PNG/LINK|
 |Autor| @vinasco467|
 
-Revisión 
+## Review
 |Criteria| Comment| Done by |
 |-|-|-|
 | Complete |The user story includes key dashboard metrics: total patients, active doctors, today’s appointments, monthly appointments, confirmation rates, and the list of today’s appointments, It covers the main usage scenarios of the administrative dashboard.|@vinasco467|
 |Consistent|The story does not contradict other user stories. It aligns with HU01, HU02, and HU03, as it relies on data generated from registration, verification, and login processes.|@vinasco467|
-|Negotiable|The story does not define specific technologies or implementation details.
-It allows the development team to decide how the dashboard metrics and visualizations are built. |@vinasco467|
+|Negotiable|The story does not define specific technologies or implementation details. It allows the development team to decide how the dashboard metrics and visualizations are built. |@vinasco467|
 |valuable|It provides administrators with a clear overview of system performance, supporting monitoring and decision-making.|@vinasco467|
 |Estimable|The acceptance criteria are clear and specific, making it possible to estimate development effort accurately.|@vinasco467|
-|Short|The story is focused only on displaying dashboard information.
-It does not include editing, configuration, or additional management features.|@vinasco467|
+|Short|The story is focused only on displaying dashboard information. It does not include editing, configuration, or additional management features.|@vinasco467|
 | verifiable|It can be verified by checking that each metric is displayed correctly and that the data loads properly when the dashboard is accessed.|@vinasco467|
 
 --------------------------------------------------------------------------------------------------
+
+
+# HU-05 - Make an appointment.
+| Identifier| HU-05 | 
+|-----------|------|
+| Name |Make an appointment|
+|Description | As an user, I want to to make an appointment with a health professional|
+| Acceptance criteria | 1. The section will require a "New Appointment" button.<br>2. It must display confirmed appointments and those pending acceptance.<br>3. It will include a search bar, where users can search by patient, doctor, or reason for the appointment.<br>4. It will allow viewing the details of each appointment, whether confirmed or pending.<br>5. It must include the page’s default left-side menu.<br>6. In each appointment, the following must be displayed: the patient’s name, the doctor’s name who will attend them, and the reason for the consultation.<br>7. It must include a small dropdown menu in which appointments can be filtered by: All Statuses, Scheduled, Confirmed, Completed, Canceled, No-Show.|
+| Mockups |PNG/LINK|
+|Autor| @vinasco467|
+
+##Review
+|Criteria| Comment| Done by |
+|-|-|-|
+| Complete | |@calvoleo29|
+| Consistent | |@calvoleo29|
+|Negotiable| | @calvoleo29|
+|valuable||@calvoleo29|
+|Estimable||@calvoleo29|
+|Short||@calvoleo29|
+| verifiable| |@calvoleo29|
+
+-----------------------------------------------------------------------------------------
+
+# HU-06 - Cancel Appointment.
+| Identifier| HU06 | 
+|-----------|------|
+| Name |Cancel Appointment|
+|Description |As an administrator, I want to cancel a medical appointment so that the schedule remains accurate and the time slot becomes available again.|
+|Acceptance criteria|1. The administrator can select a scheduled appointment.<br> 2. An option to cancel the appointment is available.<br> 3. The system asks for confirmation before completing the cancellation.<br> 4. The appointment status changes to “Cancelled”.<br> 5. The time slot becomes available again in the schedule.<br> 6. The patient receives a notification about the cancellation.<br> 7. The cancellation is recorded in the appointment history.|
+|Mockups|PNG/LINK|
+|Autor| @vinasco467|
+
+## Review
+|Criteria| Comment| Done by |
+|-|-|-|
+| Complete |The story includes selecting the appointment, confirming cancellation, updating the status, freeing the time slot, and notifying the patient.|@vinasco467|
+|Consistent|It does not conflict with other system stories and integrates properly with appointment management and rescheduling.|@vinasco467|
+|Negotiable|It does not specify technical implementation details for cancellation or notifications.|@vinasco467|
+|valuable|It helps keep the schedule accurate and prevents time slot conflicts.|@vinasco467|
+|Estimable|The acceptance criteria are clear and allow accurate effort estimation.|@vinasco467|
+|Short|It focuses only on the appointment cancellation process without adding extra features.|@vinasco467|
+| verifiable|It can be verified by checking that the status changes to “Cancelled”, the time slot becomes available, and the patient receives the notification.|@vinasco467|
+
+----------------------------------------------------------------------------------------------------
 
 
 # HU## - TEMPLATE.
@@ -97,7 +140,7 @@ It does not include editing, configuration, or additional management features.|@
 | Mockups ||
 |Autor| @vinasco467|
 
-Review
+##Review
 |Criteria| Comment| Done by |
 |-|-|-|
 | Complete | |@calvoleo29|
