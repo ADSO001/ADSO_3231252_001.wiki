@@ -63,25 +63,28 @@
 | verifiable| It is testable by entering the right log info and acessing the account without gtting a password error |@calvoleo29|
 -------------------------------------------------------------------------------------------------------------
 
-# HU-04 - TEMPLATE.
-| Identifier| HU-04 | 
+# HU04 - Adminidtrastor main dashboard.
+| Identifier| HU04 | 
 |-----------|------|
-| Name |Patient record|
-|Description | |
-| Acceptance criteria | |
-| Mockups ||
+| Name |Adminidtrastor main dashboard|
+|Description |As an administrator, I want to access a main dashboard with key system metrics so that I can monitor the overall performance of the platform.|
+|Acceptance criteria|1. The dashboard shows the total number of registered patients.<br> 2. The dashboard shows the number of active doctors.<br> 3.It includes today’s scheduled appointments.<br> 4. It includes the total appointments for the current month.<br> 5. Confirmation performance rates are visible.<br> 6. Confirmation channels used by patients are displayed.<br> 7. A list of today’s appointments appears with their current status.<br> 8. Data is updated automatically when the page loads.|
+|Mockups|PNG/LINK|
 |Autor| @vinasco467|
 
-Review
+Revisión 
 |Criteria| Comment| Done by |
 |-|-|-|
-| Complete | |@calvoleo29|
-| Consistent | |@calvoleo29|
-|Negotiable| | @calvoleo29|
-|valuable||@calvoleo29|
-|Estimable||@calvoleo29|
-|Short||@calvoleo29|
-| verifiable| |@calvoleo29|
+| Complete |The user story includes key dashboard metrics: total patients, active doctors, today’s appointments, monthly appointments, confirmation rates, and the list of today’s appointments, It covers the main usage scenarios of the administrative dashboard.|@vinasco467|
+|Consistent|The story does not contradict other user stories.
+It aligns with HU01, HU02, and HU03, as it relies on data generated from registration, verification, and login processes.|@vinasco467|
+|Negotiable|The story does not define specific technologies or implementation details.
+It allows the development team to decide how the dashboard metrics and visualizations are built. |@vinasco467|
+|valuable|It provides administrators with a clear overview of system performance, supporting monitoring and decision-making.|@vinasco467|
+|Estimable|The acceptance criteria are clear and specific, making it possible to estimate development effort accurately.|@vinasco467|
+|Short|The story is focused only on displaying dashboard information.
+It does not include editing, configuration, or additional management features.|@vinasco467|
+| verifiable|It can be verified by checking that each metric is displayed correctly and that the data loads properly when the dashboard is accessed.|@vinasco467|
 
 --------------------------------------------------------------------------------------------------
 
