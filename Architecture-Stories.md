@@ -76,8 +76,7 @@ Revisión
 |Criteria| Comment| Done by |
 |-|-|-|
 | Complete |The user story includes key dashboard metrics: total patients, active doctors, today’s appointments, monthly appointments, confirmation rates, and the list of today’s appointments, It covers the main usage scenarios of the administrative dashboard.|@vinasco467|
-|Consistent|The story does not contradict other user stories.
-It aligns with HU01, HU02, and HU03, as it relies on data generated from registration, verification, and login processes.|@vinasco467|
+|Consistent|The story does not contradict other user stories. It aligns with HU01, HU02, and HU03, as it relies on data generated from registration, verification, and login processes.|@vinasco467|
 |Negotiable|The story does not define specific technologies or implementation details.
 It allows the development team to decide how the dashboard metrics and visualizations are built. |@vinasco467|
 |valuable|It provides administrators with a clear overview of system performance, supporting monitoring and decision-making.|@vinasco467|
