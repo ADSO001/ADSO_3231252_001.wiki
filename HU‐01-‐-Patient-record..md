@@ -1,4 +1,4 @@
-#HU-01 - Patient record.
+# HU-01 - Patient record.
 | Identifier| HU-01 | 
 |-----------|------|
 | Name |Patient record|
@@ -7,7 +7,7 @@
 | Mockups |PNG / LINK|
 |Autor| @vinasco467|
 
-##Review
+## Review
 |Criteria| Comment| Done by |
 |-|-|-|
 | Complete | |
