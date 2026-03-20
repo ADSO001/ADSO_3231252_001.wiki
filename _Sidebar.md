@@ -1,4 +1,4 @@
-# 📚 Wiki Menu
+# 📚 SIGCMI
 
 ## 🏠 Home
 - [[Home]]
