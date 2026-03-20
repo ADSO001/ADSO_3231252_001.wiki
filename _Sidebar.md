@@ -4,7 +4,7 @@
 - [[Home]]
 
 ## 📂 User's History
-- [[HU-01]]
+- [[HU‐01 ‐ Patient record.]]
 - [[User's History/HU-02]]
 
 ## 📂 Estudio
