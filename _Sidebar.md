@@ -8,5 +8,5 @@
 
 ## 📂 User's History
 - [[HU‐01 ‐ Patient record.]]
-- [[User's History/HU-02]]
+- [[HU-02 - Medical record.]]
 
