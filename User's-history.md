@@ -7,18 +7,6 @@
 | Mockups |PNG / LINK|
 |Autor| @vinasco467|
 
-## Review
-|Criteria| Comment| Done by |
-|-|-|-|
-| Complete | It's complete because we added the process that the patient should go through when signing in a new account; also, we're considering the errors and how to fix them.|@calvoleo29|
-| Consistent | It's the history for the patient to create the online account, it shouldn't be duplicated since this process should be done only one time.|@calvoleo29|
-|Negotiable| The history can be updated by the master and developers to find the most intuitive and easies way for the patients to go through the registration process.| @calvoleo29|
-|valuable|The patient will be able to access an online account and use the services provided by the health company|@calvoleo29|
-|Estimable| It has the enough information for the developers to calculate the required time to build it|@calvoleo29|
-|Short|A good developer can get it done by 1 week and a half.|@calvoleo29|
-| verifiable| It's verifiable by creating the online account and saving the patient information on the system, if it doesn't appear on the data base or on the software, it'd mean the software is not working. |@calvoleo29|
-
-
 
 
 # HU-02 - Medical record.
@@ -31,16 +19,6 @@
 |Autor| @vinasco467 @calvoleo29|
 
 
-## Review
-|Criteria| Comment| Done by |
-|-|-|-|
-| Complete | It's complete since the doctor will be able to go through the registration process, and the site will show him any error and how to fix it, also, the doctor will be informed about the application should be checked by the admin.  |@calvoleo29|
-| Consistent |It's an unique history, so it won't be associated to any users' history |@calvoleo29|
-|Negotiable|It's negotiable, so we can explore the easiest way to build it with the developers | @calvoleo29|
-|valuable|By using this, the admin will be able to get the doctors added to the system, so they will be working for the company and making money.|@calvoleo29|
-|Estimable| The history has the enough information for the developers to calculate the estimated time to build it.|@calvoleo29|
-|Short|It can be done in just one sprint.|@calvoleo29|
-|Verifiable|The system will create the application and submit it to the admin within the first 10 minutes, so the admin wil be able to review it and accept the application.|@calvoleo29|
 
 # HU-03 - User login. 
 | Identifier| HU-03 | 
@@ -51,17 +29,6 @@
 | Mockups |PNG / LINK|
 |Autor| @vinasco467 @calvoleo29|
 
-## Review
-|Criteria| Comment| Done by |
-|-|-|-|
-| Complete | The history user is complete since we are describing the process to access the account and how the site will handle any error when entering the user information |@calvoleo29|
-| Consistent | It's an unique history, so it won't be associated to any users' history |@calvoleo29|
-|Negotiable| We can explore options with the developers, so it is negotiable | @calvoleo29|
-|valuable| The users will be able to log in and make appointments, so the owner will be earning money by every appointment made |@calvoleo29|
-|Estimable|The team will be able to calculate the time to get it done, based on the requirements of the history|@calvoleo29|
-|Short|This user history can be done in 2 weeks or less.|@calvoleo29|
-| verifiable| It is testable by entering the right log info and acessing the account without gtting a password error |@calvoleo29|
--------------------------------------------------------------------------------------------------------------
 
 # HU-04 - Administrator main dashboard.
 | Identifier| HU04 | 
@@ -72,18 +39,7 @@
 |Mockups|PNG/LINK|
 |Autor| @vinasco467|
 
-## Review
-|Criteria| Comment| Done by |
-|-|-|-|
-| Complete |The user story includes key dashboard metrics: total patients, active doctors, today’s appointments, monthly appointments, confirmation rates, and the list of today’s appointments, It covers the main usage scenarios of the administrative dashboard.|@vinasco467|
-|Consistent|The story does not contradict other user stories. It aligns with HU01, HU02, and HU03, as it relies on data generated from registration, verification, and login processes.|@vinasco467|
-|Negotiable|The story does not define specific technologies or implementation details. It allows the development team to decide how the dashboard metrics and visualizations are built. |@vinasco467|
-|valuable|It provides administrators with a clear overview of system performance, supporting monitoring and decision-making.|@vinasco467|
-|Estimable|The acceptance criteria are clear and specific, making it possible to estimate development effort accurately.|@vinasco467|
-|Short|The story is focused only on displaying dashboard information. It does not include editing, configuration, or additional management features.|@vinasco467|
-| verifiable|It can be verified by checking that each metric is displayed correctly and that the data loads properly when the dashboard is accessed.|@vinasco467|
 
---------------------------------------------------------------------------------------------------
 
 
 # HU-05 - Make an appointment.
@@ -95,18 +51,7 @@
 | Mockups |PNG/LINK|
 |Autor| @vinasco467|
 
-##Review
-|Criteria| Comment| Done by |
-|-|-|-|
-| Complete | |@calvoleo29|
-| Consistent | |@calvoleo29|
-|Negotiable| | @calvoleo29|
-|valuable||@calvoleo29|
-|Estimable||@calvoleo29|
-|Short||@calvoleo29|
-| verifiable| |@calvoleo29|
 
------------------------------------------------------------------------------------------
 
 # HU-06 - Cancel Appointment.
 | Identifier| HU06 | 
@@ -117,18 +62,7 @@
 |Mockups|PNG/LINK|
 |Autor| @vinasco467|
 
-## Review
-|Criteria| Comment| Done by |
-|-|-|-|
-| Complete |The story includes selecting the appointment, confirming cancellation, updating the status, freeing the time slot, and notifying the patient.|@vinasco467|
-|Consistent|It does not conflict with other system stories and integrates properly with appointment management and rescheduling.|@vinasco467|
-|Negotiable|It does not specify technical implementation details for cancellation or notifications.|@vinasco467|
-|valuable|It helps keep the schedule accurate and prevents time slot conflicts.|@vinasco467|
-|Estimable|The acceptance criteria are clear and allow accurate effort estimation.|@vinasco467|
-|Short|It focuses only on the appointment cancellation process without adding extra features.|@vinasco467|
-| verifiable|It can be verified by checking that the status changes to “Cancelled”, the time slot becomes available, and the patient receives the notification.|@vinasco467|
 
-----------------------------------------------------------------------------------------------------
 
 
 # HU## - TEMPLATE.
