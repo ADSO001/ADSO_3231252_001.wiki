@@ -1,6 +1,7 @@
 # 📚 Wiki Menu
 
 ## 🏠 Home
+- [[Home]]
 
 ## 📂 User's History
 - [[User's History/HU-01]]
