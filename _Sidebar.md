@@ -7,7 +7,7 @@
 - [[Team members]]
 
 ## 📂 User's History
-- [[HU‐01 ‐ Patient record.]]
+- [[UH‐01 ‐ Patient record.]]
 - [[HU‐02 ‐ Medical record.]]
 
 ## 📂 Diagrams
