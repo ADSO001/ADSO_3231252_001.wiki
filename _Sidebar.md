@@ -11,3 +11,4 @@
 - [[HU‐02 ‐ Medical record.]]
 
 ## 📂 Diagrams
+- [[Context Diagram.]]
