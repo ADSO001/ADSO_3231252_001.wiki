@@ -1,4 +1,3 @@
-# UH-04 - Administrator main dashboard.
 | Identifier| HU04 | 
 |-----------|------|
 | Name |Administrator main dashboard|
