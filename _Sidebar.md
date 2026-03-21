@@ -20,3 +20,4 @@
 
 ## 📂 Diagrams.
 - [[Context Diagram.]]
+- [[Sequence Diagram.]]
