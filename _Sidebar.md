@@ -21,3 +21,4 @@
 ## 📂 Diagrams.
 - [[Context Diagram.]]
 - [[Sequence Diagram.]]
+- [[Architecture diagram.]]
