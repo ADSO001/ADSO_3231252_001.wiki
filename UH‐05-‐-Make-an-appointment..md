@@ -1,4 +1,3 @@
-# HU-05 - Make an appointment.
 | Identifier| HU-05 | 
 |-----------|------|
 | Name |Make an appointment|
