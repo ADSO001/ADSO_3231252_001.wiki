@@ -1,4 +1,3 @@
-# UH-02 - Medical record.
 | Identifier| HU-02 | 
 |-----------|------|
 | Name |Registration and approval of doctor|
