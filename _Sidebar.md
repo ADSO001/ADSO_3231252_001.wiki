@@ -22,3 +22,4 @@
 - [[Context diagram.]]
 - [[Sequence diagram.]]
 - [[Architecture diagram.]]
+- [[Components' diagram.]]
