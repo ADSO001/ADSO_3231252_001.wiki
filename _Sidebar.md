@@ -13,6 +13,7 @@
 - [[UH‐04 ‐ Administrator main dashboard.]]
 - [[UH‐05 ‐ Make an appointment.]]
 - [[UH‐06 ‐ Cancel Appointment.]]
+- [[UH‐07 ‐ Reschedule an appointment.]]
 
 ## 📂 User's History (Mobile).
 - [[UH‐01 ‐ Patient record.]]
