@@ -19,6 +19,6 @@
 - [[UH‐02 ‐ Medical record.]]
 
 ## 📂 Diagrams.
-- [[Context Diagram.]]
-- [[Sequence Diagram.]]
+- [[Context diagram.]]
+- [[Sequence diagram.]]
 - [[Architecture diagram.]]
