@@ -4,7 +4,7 @@
 - [[Home]]
 
 ## 📂 Members.
-- [[Team members]]
+- [[Team members.]]
 
 ## 📂 User's History (Web).
 - [[UH‐01 ‐ Patient record.]]
