@@ -8,7 +8,7 @@
 
 ## 📂 User's History
 - [[UH‐01 ‐ Patient record.]]
-- [[HU‐02 ‐ Medical record.]]
+- [[UH‐02 ‐ Medical record.]]
 
 ## 📂 Diagrams
 - [[Context Diagram.]]
