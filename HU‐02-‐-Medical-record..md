@@ -17,6 +17,3 @@
 |Estimable||
 |Short||
 | verifiable| |
-
-
-aquiiiii
