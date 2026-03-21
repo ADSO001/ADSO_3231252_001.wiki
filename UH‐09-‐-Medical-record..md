@@ -1,0 +1,8 @@
+UH-09 - Medical record.
+| Identifier| HU-09 | 
+|-----------|------|
+| Name |Patient record|
+|Description |As  |
+| Acceptance criteria | 1. The system must display the history of previously scheduled appointments.<br>2. The system must display the appointment information, such as the doctor’s name, patient’s name, date, reason, etc.<br>3. It must indicate in the appointment information whether the appointment was completed, canceled, or if the patient did not attend.<br>4. The system must verify that the appointment date has already passed.<br>5. It must include basic personal information of the patient, such as their phone number.<br>6. It must include the number of times the patient has had a medical appointment|
+| Mockups ||
+|Autor| @vinasco467|
