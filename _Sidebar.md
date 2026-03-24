@@ -28,3 +28,4 @@
 - [[Components' diagram.]]
 - [[Entity‐Relationship Diagram (ERD).]]
 - [[Deployment diagram.]]
+- [[UML class diagram.]]
