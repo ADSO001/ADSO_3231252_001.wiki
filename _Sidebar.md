@@ -28,3 +28,4 @@
 - [[Architecture diagram.]]
 - [[Components' diagram.]]
 - [[Entity‐Relationship Diagram (ERD).]]
+- [[Deployment diagram.]]
