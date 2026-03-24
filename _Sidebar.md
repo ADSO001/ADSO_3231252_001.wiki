@@ -15,6 +15,7 @@
 - [[UH‐06 ‐ Cancel Appointment.]]
 - [[UH‐07 ‐ Reschedule an appointment.]]
 - [[UH‐08 ‐ Medical history.]]
+- [[UH‐09 ‐ Management of specialties.]]
 
 ## 📂 User's History (Mobile).
 - [[UH‐01 ‐ Patient record.]]
