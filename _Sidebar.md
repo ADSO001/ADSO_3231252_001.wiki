@@ -19,8 +19,7 @@
 - [[UH‐10 ‐ Management of specialties.]]
 
 ## 📂 User's History (Mobile).
-- [[UH‐01 ‐ Patient record.]]
-- [[UH‐02 ‐ Medical record.]]
+
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
