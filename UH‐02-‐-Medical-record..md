@@ -12,7 +12,7 @@
 | Complete | |
 | Consistent | |
 |Negotiable| |
-|valuable||
+|Valuable||
 |Estimable||
 |Short||
-| verifiable| |
+| Verifiable| |
