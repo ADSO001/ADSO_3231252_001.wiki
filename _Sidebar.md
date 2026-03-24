@@ -27,3 +27,4 @@
 - [[Sequence diagram.]]
 - [[Architecture diagram.]]
 - [[Components' diagram.]]
+- [[Entity‐Relationship Diagram (ERD).]]
