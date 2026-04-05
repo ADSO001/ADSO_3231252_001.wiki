@@ -23,7 +23,7 @@
 - [[UH‐04‐Dashboard‐menu]]
 - [[HU## ‐ Today’s Schedule – Doctor]]
 - [[HU## ‐ Upcoming Appointments]]
-- [[HU## - Appointment History]]
+- [[HU## ‐ Appointment History]]
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
