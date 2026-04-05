@@ -1,4 +1,4 @@
-# HU## - Appointment History
+
 | Identifier| HU## | 
 |-----------|------|
 | Name |Appointment History|
