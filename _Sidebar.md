@@ -29,7 +29,7 @@
 - [[HU## ‐ Create Account – Patient]]
 - [[HU## ‐ Create Account – Doctor.]]
 - [[HU## ‐ Main Menu – Administrator.]]
-- [[HU## - Dashboard – Administrator.]]
+- [[HU## ‐ Dashboard – Administrator.]]
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
