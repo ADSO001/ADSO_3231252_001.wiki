@@ -25,6 +25,7 @@
 - [[HU## ‐ Upcoming Appointments]]
 - [[HU## ‐ Appointment History]]
 - [[HU## ‐ Medical History]]
+- [[HU## ‐ LoginUser]]
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
