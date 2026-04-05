@@ -1,3 +1,2 @@
 Temporary
-
-<img width="1344" height="804" alt="image" src="https://github.com/user-attachments/assets/841a70bf-6a76-4a0f-a4d9-c5a466ea88ce" />
+<img width="1186" height="667" alt="image" src="https://github.com/user-attachments/assets/e58a82fa-c6bd-454b-aea4-f25fc670fff2" />
