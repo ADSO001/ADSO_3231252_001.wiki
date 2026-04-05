@@ -2,17 +2,6 @@
 
 | Identifier | HU## |
 |------------|------|
-| Name | Login – User |
-| Description | As a user (doctor or patient), I want to log into the system so that I can securely access my account |
-| Acceptance criteria | 1. The system must allow users to enter their registered email and password. <br> 2. Both fields must be required. <br> 3. The system must validate that the email exists in the database. <br> 4. The system must validate that the password matches the encrypted password stored in the system. <br> 5. If the credentials are incorrect, the system must display an error message. <br> 6. If the user is a Patient, the system must allow access after successful authentication. <br> 7. If the user is a Doctor with “Pending Approval” status, the system must deny access and display a message indicating that the account is under review. <br> 8. The system must redirect users to the appropriate dashboard based on their role. <br> 9. The system must create a secure session after successful login. <br> 10. The system must include a logout option to securely end the session. |
-| Mockups | SIGCMI login screen with user type selection (Doctor / Patient), email and password fields, login button and create account button |
-| Autor | felipxco |
-
-
-# HU## - TEMPLATE.
-
-| Identifier | HU## |
-|------------|------|
 | Name | Create Account – Patient |
 | Description | As a patient, I want to create an account in the system so that I can access medical services and manage my appointments |
 | Acceptance criteria | 1. The system must allow the patient to select the user type as "Patient". <br> 2. The system must require the user to fill in all personal information fields (names, surnames, email, phone number, password, confirm password, date of birth, gender, document type, document number, address, emergency contact). <br> 3. The system must validate that all required fields are completed. <br> 4. The system must validate that the email is not already registered in the database. <br> 5. The system must validate that the password meets security requirements (minimum 8–12 characters, including uppercase, lowercase, and special character). <br> 6. The system must validate that the password and confirm password fields match. <br> 7. The system must validate the format of the email and phone number. <br> 8. The system must allow the user to select options from dropdown fields (gender, document type). <br> 9. The system must store the patient information securely in the database. <br> 10. After successful registration, the system must allow the patient to log in or redirect to the login screen. |
