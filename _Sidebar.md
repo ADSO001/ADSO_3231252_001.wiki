@@ -24,6 +24,7 @@
 - [[HU## ‐ Today’s Schedule – Doctor]]
 - [[HU## ‐ Upcoming Appointments]]
 - [[HU## ‐ Appointment History]]
+- [[HU## - Medical History]]
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
