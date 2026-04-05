@@ -1,11 +1,3 @@
-
-
-
-
-
-
-# HU## - TEMPLATE.
-
 | Identifier | HU## |
 |------------|------|
 | Name | Dashboard – Administrator |
