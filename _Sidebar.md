@@ -26,6 +26,7 @@
 - [[HU## ‐ Appointment History]]
 - [[HU## ‐ Medical History]]
 - [[HU## ‐ LoginUser]]
+- [[HU## ‐ Create Account – Patient]]
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
