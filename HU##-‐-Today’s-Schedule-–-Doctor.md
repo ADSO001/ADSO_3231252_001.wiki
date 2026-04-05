@@ -1,4 +1,3 @@
-# HU## - TEMPLATE.
 | Identifier| HU## | 
 |-----------|------|
 | Name |Today’s Schedule – Doctor|
