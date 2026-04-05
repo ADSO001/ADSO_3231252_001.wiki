@@ -28,7 +28,7 @@
 - [[HU## ‐ LoginUser]]
 - [[HU## ‐ Create Account – Patient]]
 - [[HU## ‐ Create Account – Doctor.]]
-- [[HU## - Main Menu – Administrator.]]
+- [[HU## ‐ Main Menu – Administrator.]]
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
