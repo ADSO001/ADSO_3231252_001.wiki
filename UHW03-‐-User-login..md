@@ -1,4 +1,4 @@
-| Identifier| HU-03 | 
+| Identifier| UHW03 | 
 |-----------|------|
 | Name |User login.|
 |Description |1.The system must allow users to enter their registered email and password.<br>2. The system must validate that the email exists in the database.<br>3. The system must validate that the password matches the encrypted password stored in the system.<br>4. If the credentials are incorrect, the system must display an error message.<br>5. If the user is a patient, the system must allow access after successful authentication.<br>6. If the user is a doctor with “Pending Approval” status, the system must deny access and display a message indicating that the account is under review.<br>7. The system must redirect users to the appropriate dashboard based on their role.<br>8. The system must include a logout option.<br>9. The system must include a Create Account button that redirects to the account creation view.<br>10. The system must include a Login button that redirects to the appropriate role view.<br>11. The system must provide two buttons to select the login role: Doctor and Patient.<br>12. The system must include a text link that says: "Forgot your password?"<br>|
