@@ -1,4 +1,4 @@
-| Identifier | HU## |
+| Identifier | UHM08 |
 |------------|------|
 | Name | Create Account – Patient |
 | Description | As a patient, I want to create an account in the system so that I can access medical services and manage my appointments |
