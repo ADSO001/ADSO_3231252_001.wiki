@@ -1,7 +1,7 @@
 # 📚 SIGCMI
 
 ## 🏠 Home.
-- [[Home.]]
+- [[Home]]
 
 ## 📂 Members.
 - [[Team members.]]
