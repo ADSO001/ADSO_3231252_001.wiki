@@ -1,4 +1,4 @@
-| Identifier | HU## |
+| Identifier | UHM10 |
 |------------|------|
 | Name | Main Menu – Administrator |
 | Description | As an administrator, I want to access a main menu so that I can manage the different system functionalities |
