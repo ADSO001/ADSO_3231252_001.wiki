@@ -1,5 +1,5 @@
 
-| Identifier| HU-06 | 
+| Identifier| UHW06  | 
 |-----------|------|
 | Name |Cancel Appointment|
 |Description |As an administrator, I want to cancel a medical appointment so that the schedule remains accurate and the time slot becomes available again.|
