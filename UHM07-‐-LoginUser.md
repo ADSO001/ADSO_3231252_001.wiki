@@ -1,6 +1,4 @@
-HU## - LoginUser.
-
-| Identifier | HU## |
+| Identifier | UHM07 |
 |------------|------|
 | Name | User login|
 | Description | As a user (doctor or patient), I want to log into the system so that I can securely access my account |
