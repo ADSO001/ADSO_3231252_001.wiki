@@ -1,5 +1,5 @@
 
-| Identifier| HU## | 
+| Identifier| UHM06 | 
 |-----------|------|
 | Name |Medical History|
 |Description |This feature will allow the doctor to view each patient’s medical history, as well as create and edit records.  |
