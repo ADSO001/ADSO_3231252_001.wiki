@@ -1,4 +1,4 @@
-| Identifier| HU-02 | 
+| Identifier| UHW02 | 
 |-----------|------|
 | Name |Registration and approval of doctor|
 |Description | As a doctor, I want to sing up an online account to manage my patients' appointments and health history.|
