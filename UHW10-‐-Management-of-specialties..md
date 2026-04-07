@@ -1,4 +1,4 @@
-| Identifier | HU-10|
+| Identifier | UHW10 |
 |------------|-------|
 | Name | management of specialties |
 | Description | As an administrator, I want to view, search, edit, and manage doctors' information and schedules, so that I can keep the system updated and ensure proper appointment management. |
