@@ -1,4 +1,4 @@
-| Identifier| HU-05 | 
+| Identifier| UHW05 | 
 |-----------|------|
 | Name |Make an appointment|
 |Description | As an user, I want to to make an appointment with a health professional|
