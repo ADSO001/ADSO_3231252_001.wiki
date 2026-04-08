@@ -3,5 +3,5 @@
 | Name | Dashboard – Administrator |
 | Description | As an administrator, I want to view a dashboard with system metrics so that I can monitor the performance and activity of the platform |
 | Acceptance criteria | 1. The system must display the main dashboard after the administrator logs in. <br> 2. The dashboard must include summary cards with the following labels: "Total pacientes", "Médicos activos", "Citas hoy", and "Citas del mes". <br> 3. Each summary card must display a numeric value corresponding to the metric. <br> 4. The system must display a section called "Tasas de rendimiento" including "Tasa de confirmación" and "Tasa de inasistencia". <br> 5. The system must visually represent performance rates (e.g., progress bars). <br> 6. The dashboard must include a section called "Canales de confirmación"  "WhatsApp", "Email", "Teléfono" y "Manual". <br> 7. The system must display percentages for each confirmation channel. <br> 8. The dashboard must include a list of "Citas de hoy" showing scheduled appointments. <br> 9. Each appointment must display time, patient name, and status (example, "Confirmado", "Pendiente"). <br> 10. The system must include the title "Panel principal" visible at the top. <br> 11. The system must allow access to the side menu from the dashboard. |
-| Mockups | |
-| Autor | |
+| Mockups |<img width="484" height="855" alt="image" src="https://github.com/user-attachments/assets/7ba4cc79-fd54-4073-a073-4cf659832fbd" /> |
+| Autor |@felipxco|
