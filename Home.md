@@ -45,96 +45,99 @@ It does not include:
 * [Context diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/Context-diagram.)
 * [Sequence diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/Sequence-diagram.)
 
-4. Functional Requirements
-FR-01 Patient Registration
-FR-02 Doctor Registration
-FR-03 JWT Authentication
-FR-04 Availability Management (doctor)
-FR-05 Appointment Scheduling
-FR-06 Appointment Cancellation
-FR-07 Appointment Rescheduling
-FR-08 Automatic Notification
-FR-09 Medical History Consultation
-FR-10 Administrative Dashboard
-5. Non-Functional Requirements
+## 4. Functional Requirements: 
+* FR-01 Patient Registration
+* FR-02 Doctor Registration
+* FR-03 JWT Authentication
+* FR-04 Availability Management (doctor)
+* FR-05 Appointment Scheduling
+* FR-06 Appointment Cancellation
+* FR-07 Appointment Rescheduling
+* FR-08 Automatic Notification
+* FR-09 Medical History Consultation
+* FR-10 Administrative Dashboard
+
+## 5. Non-Functional Requirements
 
 Security:
-
-Password encryption with bcrypt
-JWT with expiration
-Role-based access control
-Protection against SQL injection
+* Password encryption with bcrypt
+* JWT with expiration
+* Role-based access control
+* Protection against SQL injection
 
 Performance:
 
-The system must support at least 50 concurrent users
-Average response time must not exceed 3 seconds
+* The system must support at least 50 concurrent users
+* Average response time must not exceed 3 seconds
 
 Availability:
 
-95% uptime in a local environment
+* 95% uptime in a local environment
 
 Confidentiality:
 
-Protected medical data
-Role-based restricted access
-6. Data Model (Required)
+* Protected medical data
+* Role-based restricted access
+
+## 6. Data Model (Required):
 
 Must include an entity-relationship diagram with entities.
 
-Data Model (Entities):
+**Data Model (Entities):**
 
-Patient
-Doctor
-Specialty
-Appointment
-MedicalHistory
-Role
-User
-7. Project Management
+* Patient
+* Doctor
+* Specialty
+* Appointment
+* MedicalHistory
+* Role
+* User
+
+## 7. Project Management
 
 Scrum methodology with defined sprints and mandatory use of Git Flow.
 
-8. Deliverables
+## 8. Deliverables
 
 Source code, documentation, demo video, diagrams, and technical manual.
 
-Important Academic Note
+**Important Academic Note**
 
-The project will NOT be evaluated as complete if it does not include:
+The project **will NOT be evaluated as complete** if it does not include:
 
-Architecture Diagram
-Component Diagram
-Deployment Diagram
-Class Diagram
-Entity-Relationship Model
-Context Diagram
-Sequence Diagrams
+* Architecture Diagram
+* Component Diagram
+* Deployment Diagram
+* Class Diagram
+* Entity-Relationship Model
+* Context Diagram
+* Sequence Diagrams
 
 Each diagram must:
 
-Be explained
-Be consistent with the code
-Match the implemented data model
-9. User Stories (Minimum Backlog)
-US-01 Patient Registration
-US-02 Doctor Registration
-US-03 Secure Login
-US-04 Availability Management
-US-05 Schedule Appointment
-US-06 Cancel Appointment
-US-07 Reschedule Appointment
-US-08 Notification Reminder
-US-09 Medical History
-US-10 Administrative Dashboard
-US-11 Specialty Management
+* Be explained
+* Be consistent with the code
+* Match the implemented data model
+
+## 9. User Stories (Minimum Backlog)
+* US-01 Patient Registration
+* US-02 Doctor Registration
+* US-03 Secure Login
+* US-04 Availability Management
+* US-05 Schedule Appointment
+* US-06 Cancel Appointment
+* US-07 Reschedule Appointment
+* US-08 Notification Reminder
+* US-09 Medical History
+* US-10 Administrative Dashboard
+* US-11 Specialty Management
 
 Fibonacci estimation required.
 
-10. Assumptions and Limitations
-Does not include integration with real EPS (health providers)
-Does not include real payments
-Does not include advanced clinical history
+## 10. Assumptions and Limitations
+* Does not include integration with real EPS (health providers)
+* Does not include real payments
+* Does not include advanced clinical history
 
 
 
