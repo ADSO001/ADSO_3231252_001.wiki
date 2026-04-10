@@ -1,1 +1,3 @@
+This sequence diagram shows how a user interacts with the system step by step. First, the user logs in through the frontend, which sends the data to the backend to validate it in the database. If the user is not found, the system allows registration by saving new user data. Once authenticated, the user can view a list of doctors retrieved from the database, select one, and request available schedules. The backend checks and verifies this information with the database, then returns the available schedules to the frontend to display to the user.
+
 ![347fa10a-f4fd-47ca-b24b-6054db7333bc](https://github.com/user-attachments/assets/9ad31a12-7789-45b7-9897-f7b79f522b67)
