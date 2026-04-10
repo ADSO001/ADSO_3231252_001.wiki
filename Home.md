@@ -105,13 +105,13 @@ Source code, documentation, demo video, diagrams, and technical manual.
 
 The project **will NOT be evaluated as complete** if it does not include:
 
-* Architecture Diagram
-* Component Diagram
-* Deployment Diagram
-* Class Diagram
-* Entity-Relationship Model
-* Context Diagram
-* Sequence Diagrams
+* [Software architecture diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/Architecture-diagram.)
+* [Components' diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/Components%27-diagram.)
+* [Deployment diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/Deployment-diagram.)
+* [UML class diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/UML-class-diagram.)
+* [Entity‐Relationship Diagram (ERD).](https://github.com/ADSO001/ADSO_3231252_001/wiki/Entity%E2%80%90Relationship-Diagram-%28ERD%29.)
+* [Context diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/Context-diagram.)
+* [Sequence diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/Sequence-diagram.)
 
 Each diagram must:
 
