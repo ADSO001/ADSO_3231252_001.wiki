@@ -36,3 +36,6 @@ It does not include:
 * Actual billing
 * Integration with actual Health Insurance Companies (EPS)
 
+## 3. System architecture.
+[[
+
