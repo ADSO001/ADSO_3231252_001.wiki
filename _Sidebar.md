@@ -21,7 +21,6 @@
 
 
 ## 📂 User's History (Mobile).
-- [[UHM01 ‐ User login]]
 - [[UHM02 ‐ Dashboard_menu.]]
 - [[UHM03 ‐ Today’s Schedule – Doctor]]
 - [[UHM04 ‐ Upcoming Appointments]]
