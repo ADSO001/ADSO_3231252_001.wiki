@@ -10,7 +10,7 @@
 - [[UHW01 ‐ Patient registration.]]
 - [[UHW02 ‐ Medical registration.]]
 - [[UHW03 ‐ User login.]]
-- [[UHW04 ‐ main dashboard - admin view.]]
+- [[UHW04 ‐ main dashboard ‐ admin view.]]
 - [[UHW05 ‐ Make an appointment - admin view.]]
 - [[UHW06 ‐ Cancel Appointment.]]
 - [[UHW07 ‐ Reschedule an appointment.]]
