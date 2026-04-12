@@ -3,7 +3,7 @@
 |-----------|------|
 | Name |Cancel Appointment|
 |Description |As an administrator, I want to cancel a medical appointment so that the schedule remains accurate and the time slot becomes available again.|
-|Acceptance criteria|1. The administrator can select a scheduled appointment.<br> 2. An option to cancel the appointment is available.<br> 3. The system asks for confirmation before completing the cancellation.<br> 4. The appointment status changes to “Cancelled”.<br> 5. The time slot becomes available again in the schedule.<br> 6. The patient receives a notification about the cancellation.<br> 7. The cancellation is recorded in the appointment history.|
+|Acceptance criteria|1. It must have a "Log Out" button.<br> 2. The system must have buttons to navigate to the "Medical History" and "New Appointment" sections.<br> 3. It must include the user's basic information such as first name, last name, and a profile image.<br> 4. It must include counters for upcoming appointments, completed consultations, and medical history records.<br> 5. A card (or panel) must be displayed for each upcoming appointment, showing details such as date, time, reason, doctor, and appointment status.<br> 6. It must include a button to cancel the appointment, which triggers a confirmation message.<br> 7. It must include a button to reschedule the appointment.|
 |Mockups|![e5b1c35d-7570-48d7-8b15-e6411c287f9a](https://github.com/user-attachments/assets/a9c07c8e-eba7-430a-9d73-5dde5f93bede)|
 |Autor| @vinasco467|
 
