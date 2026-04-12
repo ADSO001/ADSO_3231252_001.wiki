@@ -26,9 +26,6 @@
 - [[UHM04 ‐ Upcoming Appointments]]
 - [[UHM05 ‐ Appointment History]]
 - [[UHM06 ‐ Medical History]]
-- [[UHM07 ‐ xxxxxx]]
-- [[UHM08 ‐ Create Account – Patient view.]]
-- [[UHM09 ‐ Create Account – Doctor view.]]
 - [[UHM10 ‐ Main Menu – Admin view.]]
 - [[UHM11 ‐ Dashboard – Admin view.]]
 
