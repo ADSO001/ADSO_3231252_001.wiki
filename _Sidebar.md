@@ -7,7 +7,7 @@
 - [[Team members.]]
 
 ## 📂 User's History (Web).
-- [[UHW01 ‐ Patient record.]]
+- [[UHW01 ‐ Patient registration.]]
 - [[UHW02 ‐ Medical record.]]
 - [[UHW03 ‐ User login.]]
 - [[UHW04 ‐ Administrator main dashboard.]]
