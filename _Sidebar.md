@@ -11,7 +11,7 @@
 - [[UHW02 ‐ Medical record.]]
 - [[UHW03 ‐ User login.]]
 - [[UHW04 ‐ Administrator main dashboard.]]
-- [[UHW05 ‐ Make an appointment.]]
+- [[UHW05 ‐ Make an appointment - admin view.]]
 - [[UHW06 ‐ Cancel Appointment.]]
 - [[UHW07 ‐ Reschedule an appointment.]]
 - [[UHW08 ‐ Medical history.]]
