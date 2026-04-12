@@ -27,7 +27,7 @@
 - [[UHM05 ‐ Appointment History]]
 - [[UHM06 ‐ Medical History]]
 - [[UHM10 ‐ Main Menu – Admin view.]]
-- [[UHM11 ‐ Dashboard – Admin view.]]
+
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
