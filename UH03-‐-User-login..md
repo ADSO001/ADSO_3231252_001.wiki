@@ -1,4 +1,4 @@
-| Identifier| UHW03 | 
+| Identifier| UH03 | 
 |-----------|------|
 | Name |User login.|
 |Description | As an user, I want to sign up an online account so that I can manage my information.|
