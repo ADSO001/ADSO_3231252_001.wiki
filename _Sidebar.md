@@ -17,6 +17,8 @@
 - [[UHW08 ‐ Medical history.]]
 - [[UHW09 ‐ Dashboard management.]]
 - [[UHW10 ‐ Management of specialties.]]
+- [[UHW11 - Medical history - patient view.]]
+
 
 ## 📂 User's History (Mobile).
 - [[UHM01 ‐ User login]]
@@ -26,10 +28,10 @@
 - [[UHM05 ‐ Appointment History]]
 - [[UHM06 ‐ Medical History]]
 - [[UHM07 ‐ xxxxxx]]
-- [[UHM08 ‐ Create Account – Patient]]
-- [[UHM09 ‐ Create Account – Doctor.]]
-- [[UHM10 ‐ Main Menu – Administrator.]]
-- [[UHM11 ‐ Dashboard – Administrator.]]
+- [[UHM08 ‐ Create Account – Patient view.]]
+- [[UHM09 ‐ Create Account – Doctor view.]]
+- [[UHM10 ‐ Main Menu – Admin view.]]
+- [[UHM11 ‐ Dashboard – Admin view.]]
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
