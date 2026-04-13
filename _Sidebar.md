@@ -19,7 +19,7 @@
 - [[UHW10 ‐ Management of specialties.]]
 - [[UHW11 - Medical history - patient view.]]
 - [[UHM12 ‐ Dashboard menu ‐ admin view.]]
-- [[UHW13 ‐ Current schedule – Doctor view.]
+- [[UHW13 ‐ Current schedule – Doctor view.]]
 - [[UHM04 ‐ Upcoming Appointments]]
 - [[UHM05 ‐ Appointment History]]
 - [[UHM10 ‐ Main Menu – Admin view.]]
