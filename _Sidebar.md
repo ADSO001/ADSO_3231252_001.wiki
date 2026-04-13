@@ -21,7 +21,7 @@
 - [[UHM12 ‐ Dashboard menu ‐ admin view.]]
 - [[UHW13 ‐ Current schedule – Doctor view.]]
 - [[UHW14 ‐ Next appointments ‐ Doctor view.]]
-- [[UHM05 ‐ Appointment History]]
+- [[UHW15 ‐ Appointments history ‐ Doctor view.]]
 - [[UHM10 ‐ Main Menu – Admin view.]]
 
 
