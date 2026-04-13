@@ -1,4 +1,3 @@
-# HU## - TEMPLATE.
 | Identifier| HU## | 
 |-----------|------|
 | Name |Patient record|
@@ -10,13 +9,13 @@
 ##Review
 |Criteria| Comment| Done by |
 |-|-|-|
-| Complete | |@calvoleo29|
-| Consistent | |@calvoleo29|
-|Negotiable| | @calvoleo29|
-|valuable||@calvoleo29|
-|Estimable||@calvoleo29|
-|Short||@calvoleo29|
-| verifiable| |@calvoleo29|
+| Complete | ||
+| Consistent | ||
+|Negotiable| | |
+|valuable|||
+|Estimable|||
+|Short|||
+| verifiable| ||
 
 HU-01 Registro de Paciente
 HU-02 Registro de Médico
