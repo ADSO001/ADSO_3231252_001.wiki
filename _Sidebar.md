@@ -15,7 +15,7 @@
 - [[UH06 ‐ Patient Panel.]]
 - [[UH07 ‐ Reschedule an appointment ‐ patient view.]]
 - [[UH08 ‐ Medical history ‐ admin view.]]
-- [[UHW10 ‐ Management of specialties.]]
+- [[UH10 ‐ Management of specialties.]]
 - [[UHW11 - Medical history - patient view.]]
 
 
