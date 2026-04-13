@@ -20,7 +20,7 @@
 - [[UHW11 - Medical history - patient view.]]
 - [[UHM12 ‐ Dashboard menu ‐ admin view.]]
 - [[UHW13 ‐ Current schedule – Doctor view.]]
-- [[UHM04 ‐ Upcoming Appointments]]
+- [[UHW14 ‐ Next appointments ‐ Doctor view.]]
 - [[UHM05 ‐ Appointment History]]
 - [[UHM10 ‐ Main Menu – Admin view.]]
 
