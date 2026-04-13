@@ -16,7 +16,7 @@
 - [[UHW07 ‐ Reschedule an appointment ‐ patient view.]]
 - [[UHW08 ‐ Medical history ‐ admin view.]]
 - [[UHW09 ‐ Cancel an appointment ‐ patient view.]]
-- [[UHW10 ‐ Management of specialties.]]
+- [[UHW10 ‐ Management of specialties - Admin view.]]
 - [[UHW11 - Medical history - patient view.]]
 - [[UHM12 ‐ Dashboard menu ‐ admin view.]]
 - [[UHW13 ‐ Current schedule – Doctor view.]]
