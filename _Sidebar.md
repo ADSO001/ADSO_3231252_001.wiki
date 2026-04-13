@@ -25,7 +25,6 @@
 - [[UHM03 ‐ Today’s Schedule – Doctor]]
 - [[UHM04 ‐ Upcoming Appointments]]
 - [[UHM05 ‐ Appointment History]]
-- [[UHM06 ‐ Medical History]]
 - [[UHM10 ‐ Main Menu – Admin view.]]
 
 
