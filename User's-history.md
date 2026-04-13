@@ -1,4 +1,4 @@
-| Identifier| HU## | 
+| Identifier| UH## | 
 |-----------|------|
 | Name |Patient record|
 |Description | |
