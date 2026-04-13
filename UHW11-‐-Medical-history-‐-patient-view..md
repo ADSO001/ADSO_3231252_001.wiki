@@ -3,8 +3,8 @@
 | Name |Patient record|
 |Description | |
 | Acceptance criteria | |
-| Mockup Web|<img width="859" height="722" alt="image" src="https://github.com/user-attachments/assets/b410976a-0f65-43d7-9560-c4a2e02a39ba" />|
-| Mockup Mobile |<img width="422" height="753" alt="image" src="https://github.com/user-attachments/assets/ffbe2551-b2be-47ee-a356-65fda9857350" />|
+| Mockup Web|<img width="757" height="638" alt="image" src="https://github.com/user-attachments/assets/f8728a80-0db3-4094-92be-9150c65dba39" />|
+| Mockup Mobile |<img width="475" height="845" alt="image" src="https://github.com/user-attachments/assets/8c97882c-3387-4e59-bd03-451f4ed05fc0" />|
 |Autor| |
 
 ## Review
