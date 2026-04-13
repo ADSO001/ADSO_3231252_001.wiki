@@ -23,7 +23,7 @@
 - [[UHW14 ‐ Next appointments ‐ Doctor view.]]
 - [[UHW15 ‐ Appointments history ‐ Doctor view.]]
 - [[UHW16 ‐ Make an appointment ‐ Patient view.]]
-- [[UHW17 ‐ Appointment ‐ admin view.]]
+- [[UHW17 ‐ Appointments ‐ admin view.]]
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
