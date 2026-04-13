@@ -18,7 +18,7 @@
 - [[UHW09 ‐ Cancel an appointment ‐ patient view.]]
 - [[UHW10 ‐ Management of specialties.]]
 - [[UHW11 - Medical history - patient view.]]
-- [[UHM02 ‐ Dashboard_menu.]]
+- [[UHM12 ‐ Dashboard_menu.]]
 - [[UHM03 ‐ Today’s Schedule – Doctor]]
 - [[UHM04 ‐ Upcoming Appointments]]
 - [[UHM05 ‐ Appointment History]]
