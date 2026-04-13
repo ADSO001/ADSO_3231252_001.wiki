@@ -15,7 +15,7 @@
 - [[UH06 ‐ Patient Panel.]]
 - [[UH07 ‐ Reschedule an appointment ‐ patient view.]]
 - [[UH08 ‐ Medical history.]]
-- [[UHW09 ‐ Dashboard management.]]
+
 - [[UHW10 ‐ Management of specialties.]]
 - [[UHW11 - Medical history - patient view.]]
 
