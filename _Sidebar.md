@@ -11,7 +11,7 @@
 - [[UHW02 ‐ Medical registration.]]
 - [[UHW03 ‐ User login.]]
 - [[UHW04 ‐ main dashboard ‐ admin view.]]
-- [[UHW05 ‐ Make an appointment ‐ admin view.]]
+- [[UHW05 ‐ Patient management ‐ admin view.]]
 - [[UHW06 ‐ Patient Panel.]]
 - [[UHW07 ‐ Reschedule an appointment ‐ patient view.]]
 - [[UHW08 ‐ Medical history ‐ admin view.]]
