@@ -6,7 +6,7 @@
 ## 📂 Members.
 - [[Team members.]]
 
-## 📂 User's History (Web).
+## 📂 User's History.
 - [[UHW01 ‐ Patient registration.]]
 - [[UHW02 ‐ Medical registration.]]
 - [[UHW03 ‐ User login.]]
