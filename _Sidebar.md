@@ -32,3 +32,6 @@
 - [[Entity‐Relationship Diagram (ERD).]]
 - [[Deployment diagram.]]
 - [[UML class diagram.]]
+
+## Resources
+- [[user's history]]
