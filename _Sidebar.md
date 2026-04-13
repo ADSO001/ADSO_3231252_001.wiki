@@ -12,7 +12,7 @@
 - [[UH03 ‐ User login.]]
 - [[UH04 ‐ main dashboard ‐ admin view.]]
 - [[UHW05 ‐ Make an appointment ‐ admin view.]]
-- [[UHW06 ‐ Cancel Appointment.]]
+- [[UH06 ‐ Patient Panel.]]
 - [[UHW07 ‐ Reschedule an appointment.]]
 - [[UH08 ‐ Medical history.]]
 - [[UHW09 ‐ Dashboard management.]]
