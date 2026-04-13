@@ -1,4 +1,3 @@
-# HU## - TEMPLATE.
 | Identifier| HU## | 
 |-----------|------|
 | Name |Patient record|
