@@ -14,7 +14,7 @@
 - [[UHW05 ‐ Make an appointment ‐ admin view.]]
 - [[UHW06 ‐ Cancel Appointment.]]
 - [[UHW07 ‐ Reschedule an appointment.]]
-- [[UHW08 ‐ Medical history.]]
+- [[UH08 ‐ Medical history.]]
 - [[UHW09 ‐ Dashboard management.]]
 - [[UHW10 ‐ Management of specialties.]]
 - [[UHW11 - Medical history - patient view.]]
