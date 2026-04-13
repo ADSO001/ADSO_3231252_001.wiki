@@ -17,9 +17,6 @@
 - [[UH08 ‐ Medical history ‐ admin view.]]
 - [[UH10 ‐ Management of specialties.]]
 - [[UH11 - Medical history - patient view.]]
-
-
-## 📂 User's History (Mobile).
 - [[UHM02 ‐ Dashboard_menu.]]
 - [[UHM03 ‐ Today’s Schedule – Doctor]]
 - [[UHM04 ‐ Upcoming Appointments]]
