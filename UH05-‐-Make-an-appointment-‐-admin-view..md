@@ -1,4 +1,4 @@
-| Identifier| UHW05 | 
+| Identifier| UH05 | 
 |-----------|------|
 | Name |Make an appointment|
 |Description | As an admin, I want to to make an appointment with a health professional|
