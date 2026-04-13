@@ -16,7 +16,7 @@
 - [[UH07 ‐ Reschedule an appointment ‐ patient view.]]
 - [[UH08 ‐ Medical history ‐ admin view.]]
 - [[UH10 ‐ Management of specialties.]]
-- [[UHW11 - Medical history - patient view.]]
+- [[UH11 - Medical history - patient view.]]
 
 
 ## 📂 User's History (Mobile).
