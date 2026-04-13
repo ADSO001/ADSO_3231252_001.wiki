@@ -1,4 +1,4 @@
-| Identifier| UHW07 | 
+| Identifier| UH07 | 
 |-----------|------|
 | Name |Reschedule an appointment.|
 |Description |As an patient, i want to reschedule an appointment since i may not assist. |
