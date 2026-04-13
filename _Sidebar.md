@@ -22,7 +22,6 @@
 - [[UHW13 ‐ Current schedule – Doctor view.]]
 - [[UHW14 ‐ Next appointments ‐ Doctor view.]]
 - [[UHW15 ‐ Appointments history ‐ Doctor view.]]
-- [[UHM10 ‐ Main Menu – Admin view.]]
 
 
 ## 📂 Diagrams.
