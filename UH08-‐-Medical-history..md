@@ -1,4 +1,4 @@
-| Identifier| UHW08 | 
+| Identifier| UH08 | 
 |-----------|------|
 | Name |Medical history|
 |Description |As admin, I want to explore the information about the appointment and medical history |
