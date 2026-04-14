@@ -12,7 +12,7 @@
 - [[UHW03 ‐ User login.]]
 - [[UHW04 ‐ main dashboard ‐ admin view.]]
 - [[UHW05 ‐ Patient management ‐ admin view.]]
-- [[UHW06 ‐ Appointments ‐ patient view.]].
+- [[UHW06 ‐ Appointments ‐ patient view.]]
 - [[UHW07 ‐ Reschedule an appointment ‐ patient view.]]
 - [[UHW08 ‐ Medical history ‐ admin view.]]
 - [[UHW09 ‐ Cancel an appointment ‐ patient view.]]
@@ -25,6 +25,8 @@
 - [[UHW16 ‐ Make an appointment ‐ Patient view.]]
 - [[UHW17 ‐ Appointments ‐ admin view.]]
 - [[UHW18 ‐ General schedule ‐ admin view.]]
+- [[UHW19 ‐ Create a medical record ‐ Doctor view.]]
+
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
