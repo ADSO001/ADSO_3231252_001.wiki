@@ -24,7 +24,7 @@
 - [[UHW15 ‐ Appointments history ‐ Doctor view.]]
 - [[UHW16 ‐ Make an appointment ‐ Patient view.]]
 - [[UHW17 ‐ Appointments ‐ admin view.]]
-- [[UHW18 ‐ Availability ‐ admin view.]]
+- [[UHW18 ‐ General schedule ‐ admin view.]]
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
