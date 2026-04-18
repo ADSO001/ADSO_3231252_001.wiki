@@ -26,7 +26,6 @@
 - [[UHW17 ‐ Appointments ‐ admin view.]]
 - [[UHW18 ‐ General schedule ‐ admin view.]]
 - [[UHW19 ‐ Create a medical record ‐ Doctor view.]]
-- [[UHW20 ‐ Recover password.]]
 
 
 ## 📂 Diagrams.
