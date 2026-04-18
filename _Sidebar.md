@@ -13,7 +13,7 @@
 - [[UHW04 ‐ main dashboard ‐ admin view.]]
 - [[UHW05 ‐ Patient management ‐ admin view.]]
 - [[UHW06 ‐ Appointments ‐ patient view.]]
-- [[UHW07 ‐ Reschedule an appointment ‐ patient view.]]
+- [[UHW07 ‐ Appointments ‐ admin view.]]
 - [[UHW08 ‐ Recover password.]]
 - [[UHW09 ‐ Cancel an appointment ‐ patient view.]]
 - [[UHW10 ‐ Management of specialties ‐ Admin view.]]
