@@ -18,12 +18,11 @@
 - [[UHW09 ‐ General schedule ‐ admin view.]]
 - [[UHW10 ‐ Management of specialties ‐ Admin view.]]
 - [[UHW11 ‐ Medical history ‐ patient view.]]
+- [[UHW12 ‐ Make an appointment ‐ Patient view.]]
 - [[UHM12 ‐ Dashboard menu ‐ admin view.]]
 - [[UHW13 ‐ Current schedule – Doctor view.]]
 - [[UHW14 ‐ Next appointments ‐ Doctor view.]]
 - [[UHW15 ‐ Appointments history ‐ Doctor view.]]
-- [[UHW16 ‐ Make an appointment ‐ Patient view.]]
-
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
