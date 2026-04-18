@@ -1,4 +1,4 @@
-| Identifier| UHW20 | 
+| Identifier| UHW08 | 
 |-----------|------|
 | Name |Recover password |
 |Description | As an user, I want to recover my password because I just forgot it|
