@@ -15,7 +15,7 @@
 - [[UHW06 ‐ Appointments ‐ patient view.]]
 - [[UHW07 ‐ Appointments ‐ admin view.]]
 - [[UHW08 ‐ Recover password.]]
-- [[UHW09 ‐ Cancel an appointment ‐ patient view.]]
+- [[UHW09 ‐ General schedule ‐ admin view.]]
 - [[UHW10 ‐ Management of specialties ‐ Admin view.]]
 - [[UHW11 ‐ Medical history ‐ patient view.]]
 - [[UHM12 ‐ Dashboard menu ‐ admin view.]]
