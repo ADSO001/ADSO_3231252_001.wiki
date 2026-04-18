@@ -7,6 +7,7 @@
 |Mockup Web|<img width="806" height="682" alt="image" src="https://github.com/user-attachments/assets/f305cb3b-2eff-4714-9bab-607cd56b204f" />|
 |Mockup Mobile|<img width="439" height="773" alt="image" src="https://github.com/user-attachments/assets/679fb74b-71e7-4e11-900a-d8997a755692" />|
 | Mockups pop-up|<img width="938" height="766" alt="image" src="https://github.com/user-attachments/assets/1769456e-ce5a-4987-8041-eb5e4e5ad000" />|
+| Mockups pop-up|<img width="574" height="465" alt="image" src="https://github.com/user-attachments/assets/5f916151-9138-4548-887b-bb04ba8f7840" />|
 |Autor| @vinasco467|
 
 ## Review
