@@ -25,8 +25,6 @@
 - [[UHW16 ‐ Make an appointment ‐ Patient view.]]
 - [[UHW17 ‐ Appointments ‐ admin view.]]
 - [[UHW18 ‐ General schedule ‐ admin view.]]
-- [[UHW19 ‐ Create a medical record ‐ Doctor view.]]
-
 
 ## 📂 Diagrams.
 - [[Context diagram.]]
