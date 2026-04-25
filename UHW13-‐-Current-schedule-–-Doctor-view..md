@@ -6,5 +6,5 @@
 | Mockup Web |<img width="978" height="822" alt="image" src="https://github.com/user-attachments/assets/370428bb-fcfb-4c28-8ce6-469c404d87f7" />|
 | Mockup Mobile |<img width="474" height="844" alt="image" src="https://github.com/user-attachments/assets/611b674d-a246-46fb-85eb-4c221220e018" />|
 | Mockup pop-up |<img width="626" height="527" alt="image" src="https://github.com/user-attachments/assets/7e6754c0-41cc-47c3-ad21-43cf1071c0fe" />|
-|Autor| @vinasco467| 
+|Autor| @calvoleo29| 
 
