@@ -11,8 +11,8 @@
 - [[Sequence diagram.]]
 - [[Architecture diagram.]]
 - [[Components' diagram.]]
-- [[Entity‐Relationship Diagram (ERD).]]
 - [[Deployment diagram.]]
+- [[Entity‐Relationship Diagram (ERD).]]
 - [[UML class diagram.]]
 
 ## 📂 User's History.
