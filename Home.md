@@ -137,8 +137,6 @@ Each diagram must:
 - [[UHW15 ‐ Appointments history ‐ Doctor view.]]
 - [[UHW16 ‐ list of doctors ‐ Admin view.]]
 
-Fibonacci estimation required.
-
 ## 10. Assumptions and Limitations
 * Does not include integration with real EPS (health providers)
 * Does not include real payments
