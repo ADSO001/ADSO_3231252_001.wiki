@@ -6,6 +6,15 @@
 ## 📂 Members.
 - [[Team members.]]
 
+## 📂 Diagrams.
+- [[Context diagram.]]
+- [[Sequence diagram.]]
+- [[Architecture diagram.]]
+- [[Components' diagram.]]
+- [[Entity‐Relationship Diagram (ERD).]]
+- [[Deployment diagram.]]
+- [[UML class diagram.]]
+
 ## 📂 User's History.
 - [[UHW01 ‐ Patient registration.]]
 - [[UHW02 ‐ Medical registration.]]
@@ -23,15 +32,6 @@
 - [[UHW14 ‐ Next appointments ‐ Doctor view.]]
 - [[UHW15 ‐ Appointments history ‐ Doctor view.]]
 - [[UHW16 ‐ list of doctors ‐ Admin view.]]
-
-## 📂 Diagrams.
-- [[Context diagram.]]
-- [[Sequence diagram.]]
-- [[Architecture diagram.]]
-- [[Components' diagram.]]
-- [[Entity‐Relationship Diagram (ERD).]]
-- [[Deployment diagram.]]
-- [[UML class diagram.]]
 
 ## Resources
 - [[user's history]]
