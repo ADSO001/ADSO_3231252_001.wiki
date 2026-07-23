@@ -8,6 +8,8 @@ Version 1
 
 Version 2
 <br>
-<img width="963" height="514" alt="image" src="https://github.com/user-attachments/assets/070309fd-eefa-44b6-91cd-95eb7deb6452" />
+<img width="811" height="481" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/479090c5-fe3a-4614-aad0-18c2e5238fae" />
+
+
 
 
