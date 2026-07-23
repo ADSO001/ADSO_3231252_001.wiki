@@ -4,5 +4,5 @@ This diagram shows the system architecture of the medical appointment platform. 
 <br><br>
 Diagram 2
 <br><br>
-<img width="695" height="760" alt="image" src="https://github.com/user-attachments/assets/65d1d304-f453-4b49-81ad-b650662c6103" />
 
+<img width="425" height="581" alt="Diagrama sin título drawio (1)" src="https://github.com/user-attachments/assets/f0c0f5e5-6a3a-453d-8c7b-8307d28bdf46" />
