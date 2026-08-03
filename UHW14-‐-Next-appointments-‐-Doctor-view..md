@@ -1,8 +1,8 @@
-| Identifier| UHM14 | 
+| Identifier| UHW14 | 
 |-----------|------|
 | Name |Upcoming Appointments|
 |Description |As a doctor, I want to view my upcoming appointments so that I can plan ahead  |
-| Acceptance criteria |1.The doctor should be able to see today’s appointments, upcoming appointments, and total consultations. <br> 2. Each section should show the number of items it contains. <br> 3. The system should display the current date. <br> 4. The doctor should always have a logout button in the top right corner. <br> 5. The system should show the doctor’s profile picture and name. <br> 6. The doctor should be able to switch between today’s appointments, upcoming appointments, and appointment history interfaces. <br> 7. The system will allow the doctor to view their scheduled future appointments.|
-| Mockup Web|<img width="824" height="690" alt="image" src="https://github.com/user-attachments/assets/22bc4754-87aa-40f1-87d9-852a92da102f" />|
-| Mockup Mobile |<img width="398" height="709" alt="image" src="https://github.com/user-attachments/assets/de77391d-f0ba-4ac2-b4be-c17abbbc6611" />|
-|Autor|@calvoleo29|
+| Acceptance criteria |1. It must have a "Log Out" button.<br> 2. It must have a doctor information card.<br> 3. It must include a "Today's Appointments" counter.<br> 4. It must include an "Upcoming Appointments" counter.<br> 5. It must include a "Total Consultations" counter.<br> 6. It must have a "Today's Schedule" button.<br> 7. It must have an "Upcoming Appointments" button.<br> 8. It must have an "Appointment History" button.<br> 9. It must have an "Upcoming Appointments" section.<br> 10. It must have an area to display the doctor's upcoming appointments.|
+| Mockup Web|<img width="1121" height="752" alt="image" src="https://github.com/user-attachments/assets/0df31c18-f110-47c8-a1a2-bef0b9850fec" />|
+| Mockup Mobile |<img width="493" height="972" alt="image" src="https://github.com/user-attachments/assets/0b279fe5-9377-44af-b1cb-06022019cd39" />|
+|Autor|@vinasco467|
