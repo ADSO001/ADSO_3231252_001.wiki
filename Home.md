@@ -1,40 +1,39 @@
-# 🏥🧑‍💻Integrated Medical Appointment Management System (SIGCMI)🧑‍💻🏥
+# 🏥🧑‍💻 Integrated Medical Appointment Management System (SIGCMI) 🧑‍💻🏥
 
 ## 1. Introduction
-SIGCMI is a web/mobile platform with WhatsApp integration for the comprehensive management of medical appointments in healthcare centers, allowing:
+SIGCMI is a web platform built with **Node.js, Express, Pug, Tailwind CSS, PostgreSQL (Sequelize), and Nodemailer (SMTP)** for the comprehensive management of medical appointments in healthcare centers, allowing:
 
-* Patient registration
-* Physician management
-* Appointment scheduling
-* Automatic confirmations
-* Basic medical records
-* Administrative panel with metrics
+* Patient registration and email confirmation
+* Doctor registration with document verification and administrative approval
+* Appointment scheduling, cancellation, and rescheduling
+* Automatic email confirmations and appointment status notifications
+* Basic medical records with PDF export
+* Administrative panel with metrics and user account management
 
 This system allows for:
 
-* Roles
-* Robust security
+* Roles (`paciente`, `medico`, `admin`)
+* Robust security (`bcrypt`, JWT cookies, CSRF protection)
 * Availability management
-* Notifications
-* Concurrency control
-* Sensitive data management (an interesting challenge)
+* Email notifications (SMTP / Mailtrap)
+* Concurrency and schedule collision control
+* Sensitive medical data management and clinical history preservation
 
 ## 2. System Scope
 
-The system will allow:
-* User registration and authentication
-* Profile management (Patient and Physician)
+The system allows:
+* User registration, email confirmation, and authentication
+* Profile management (Patient and Doctor)
 * Medical scheduling with availability by time slot
-* Appointment booking
-* Cancellation and rescheduling
-* Automatic notifications
-* Administrative panel
-* Metrics dashboard
+* Appointment booking, confirmation, cancellation, and rescheduling
+* Automatic email notifications (SMTP)
+* Clinical history recording and PDF download
+* Administrative panel and metrics dashboard
 
 It does not include:
-* Advanced medical records
-* Actual billing
-* Integration with actual Health Insurance Companies (EPS)
+* Actual billing or online payments
+* Integration with external Health Insurance Companies (EPS)
+* WhatsApp or native mobile push notifications
 
 ## 3. System architecture.
 * [Software architecture diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/Architecture-diagram.)
@@ -45,7 +44,7 @@ It does not include:
 * [Context diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/Context-diagram.)
 * [Sequence diagram.](https://github.com/ADSO001/ADSO_3231252_001/wiki/Sequence-diagram.)
 
-## 4. Functional Requirements: 
+## 4. Functional Requirements:
 * FR-01 Patient Registration
 * FR-02 Doctor Registration
 * FR-03 JWT Authentication
@@ -53,45 +52,36 @@ It does not include:
 * FR-05 Appointment Scheduling
 * FR-06 Appointment Cancellation
 * FR-07 Appointment Rescheduling
-* FR-08 Automatic Notification
-* FR-09 Medical History Consultation
+* FR-08 Automatic Email Notification (SMTP)
+* FR-09 Medical History Consultation & PDF Export
 * FR-10 Administrative Dashboard
 
 ## 5. Non-Functional Requirements
 
 Security:
 * Password encryption with bcrypt
-* JWT with expiration
+* JWT with expiration stored in HTTP-only cookies
 * Role-based access control
-* Protection against SQL injection
+* CSRF protection and SQL injection prevention via Sequelize ORM
 
 Performance:
-
 * The system must support at least 50 concurrent users
 * Average response time must not exceed 3 seconds
 
 Availability:
-
 * 95% uptime in a local environment
 
 Confidentiality:
-
 * Protected medical data
 * Role-based restricted access
 
-## 6. Data Model (Required):
+## 6. Data Model (Implemented in PostgreSQL):
 
-Must include an entity-relationship diagram with entities.
+The required domain concepts (`User`, `Role`, `Patient`, `Doctor`, `Specialty`, `Appointment`, and `MedicalHistory`) are implemented in **PostgreSQL** across **3 tables**:
 
-**Data Model (Entities):**
-
-* Patient
-* Doctor
-* Specialty
-* Appointment
-* MedicalHistory
-* Role
-* User
+* **`usuarios`**: Consolidates User, Role (`rol`), Patient, Doctor, Admin, and Specialty (`especialidad`) using Single Table Inheritance.
+* **`citas`**: Stores appointments (`UUID` primary key) linking patient and doctor (`paciente_id`, `medico_id`) with date, time, status, and archived snapshots.
+* **`historias_clinicas`**: Stores medical history records linked to the appointment (`cita_uuid`), patient (`paciente_id`), and doctor (`medico_id`), with structured `JSONB` clinical data and `ON DELETE SET NULL` history preservation.
 
 ## 7. Project Management
 
@@ -140,9 +130,4 @@ Each diagram must:
 ## 10. Assumptions and Limitations
 * Does not include integration with real EPS (health providers)
 * Does not include real payments
-* Does not include advanced clinical history
-
-
-
-
-
+* Uses email notifications (SMTP / Mailtrap) instead of WhatsApp or mobile push
