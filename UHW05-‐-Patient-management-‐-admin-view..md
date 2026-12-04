@@ -1,19 +1,21 @@
-| Identifier| UH05 | 
-|-----------|------|
-| Name |Patient management|
-|Acceptance criteria|1. It must contain the main menu on the left side, on mobile it moves to the top.<br>2. Add the logo and SIGCMI text as shown in the mockup.<br>3. It must include the Main Panel button with its page link.<br>4. It must include the Appointments button with its page link.<br>5. It must include the Patients button with its page link.<br>6. It must include the Doctors button with its page link.<br>7. It must include the Verify Doctors button with its page link.<br>8. It must include the Schedules button with its page link.<br>9. It must include a Logout button.<br>10. It must contain a user view, admin type.<br>11. Large “Patients” title text with a descriptive text below.<br>12. Search icon with a search input field.<br>13. Add a card to display patient information.<br>14. Display patient icon, name, and age.<br>15. Show all patient information.<br>16. Create a History button.<br> 17. The system must display the history of previously scheduled appointments.<br>18. The system must display the appointment information, such as the doctor’s name, patient’s name, date, reason, etc.<br>19. It must indicate in the appointment information whether the appointment was completed, canceled, or if the patient did not attend.<br>20. The system must verify that the appointment date has already passed.<br>21. It must include basic personal information of the patient, such as their phone number.<br>22. It must include the number of times the patient has had a medical appointment|
-| Mockup Web |<img width="880" height="744" alt="image" src="https://github.com/user-attachments/assets/97637d77-2cf4-4280-8c28-ca4f1c6dd226" />|
-| Mockup Mobile |<img width="420" height="742" alt="image" src="https://github.com/user-attachments/assets/688eda0e-2776-45f9-aa29-d4784eb8cdf0" />|
-| Mockup pop-up|<img width="859" height="696" alt="image" src="https://github.com/user-attachments/assets/2b43d681-6a6c-4135-b1cb-b9dec8c33f43" />|
-|Autor| @felipxco|
+| Identifier | UHW05 |
+|---|---|
+| Name | Patient management |
+| Pug View(s) & Routes | `views/patientManagement.pug`, `views/paciente_detalle.pug`, `views/templates/clinical-history-detail.pug`, `views/configuracionAdmin.pug` (`GET /patientManagement`, `GET /patientManagement/:id`, `GET /historiaClinica/:id`) |
+| Description | As an administrator (or superadmin), I want to search patients, view their personal information, and inspect their appointment history and clinical records so that I can manage patient files accurately. |
+| Acceptance criteria | 1. Sidebar & branding: The view must display the SIGCMI logo and responsive left-side admin menu (drawer on mobile) linking to Main Panel, Appointments, Patients, Doctors, Verify Doctors, Schedules, Configuration, and Log Out.<br>2. Header & live search: The view must display the "Patients" title, subtitle, and a real-time search input to filter patient cards by name, email, or document.<br>3. Patient summary cards: Each card must display patient icon/avatar, full name, document, contact information (email, phone), account status, total appointments count, and a button to view the full dossier (`/patientManagement/:id`).<br>4. Patient dossier (`views/paciente_detalle.pug`): Clicking a patient must open their detailed record with three sections: Contact Information (`Información de Contacto`), Clinical Records (`Registros Clínicos` with web detail view and A4 PDF download), and Appointment History table (`Fecha`, `Médico`, `Motivo`, `Estado`, `Historia clínica`).<br>5. Superadmin & account controls: Administrators can manage account states (`activa`, `inactiva`, `eliminada`) and archived histories via `/admin/configuracion` and `/admin/historias-archivadas`; Superadmins also have explicit deletion actions (`views/confirmarEliminacion.pug`).<br>6. Access control & UI: Restricted by `protegerRuta` + `rutaAdmin`, with dark mode, 5-language support, and the circular SIGCMI favicon. |
+| Mockup Web | <img width="880" height="744" alt="image" src="https://github.com/user-attachments/assets/97637d77-2cf4-4280-8c28-ca4f1c6dd226" /> |
+| Mockup Mobile | <img width="420" height="742" alt="image" src="https://github.com/user-attachments/assets/688eda0e-2776-45f9-aa29-d4784eb8cdf0" /> |
+| Mockup pop-up | <img width="859" height="696" alt="image" src="https://github.com/user-attachments/assets/2b43d681-6a6c-4135-b1cb-b9dec8c33f43" /> |
+| Autor | @felipxco |
 
 ## Review
-|Criteria| Comment| Done by |
-|-|-|-|
-| Complete | |
-| Consistent | |
-|Negotiable| |
-|valuable||
-|Estimable||
-|Short||
-| verifiable| |
+| Criteria | Comment | Done by |
+|---|---|---|
+| Complete | | |
+| Consistent | | |
+| Negotiable | | |
+| Valuable | | |
+| Estimable | | |
+| Short | | |
+| Verifiable | | |
