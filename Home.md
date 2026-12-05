@@ -126,6 +126,13 @@ Each diagram must:
 - [[UHW14 ‐ Next appointments ‐ Doctor view.]]
 - [[UHW15 ‐ Appointments history ‐ Doctor view.]]
 - [[UHW16 ‐ list of doctors ‐ Admin view.]]
+- [[UHW17 ‐ Landing page ‐ Public view.]]
+- [[UHW18 ‐ Profile management ‐ Patient and Doctor view.]]
+- [[UHW19 ‐ Account configuration ‐ Admin view.]]
+- [[UHW20 ‐ Archived clinical histories ‐ Admin view.]]
+- [[UHW21 ‐ Email appointment decision ‐ Doctor view.]]
+- [[UHW22 ‐ Superadmin record deletion ‐ Superadmin view.]]
+- [[UHW23 ‐ Help center ‐ Public and user view.]]
 
 ## 10. Assumptions and Limitations
 * Does not include integration with real EPS (health providers)
